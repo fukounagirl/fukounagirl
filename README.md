@@ -2,7 +2,7 @@
 
 <p align="center"
   
-![](https://komarev.com/ghpvc/?username=situationcritical&color=492131&style=social&label=blueprints)　 ${\text{\color{#612e42} the　\color{#744c47} ability　\color{#755249} to　\color{#75584c} appreciate　\color{#755e50} beauty　\color{#756356} is　\color{#74685c} an　\color{#75726b} important　\color{#878787} virtue.}}$ 　( ᐡづ ᆺ◝ᐡ)
+![](https://komarev.com/ghpvc/?username=situationcritical&color=492131&style=plastic&label=blueprints)　 ${\text{\color{#612e42} the　\color{#744c47} ability　\color{#755249} to　\color{#75584c} appreciate　\color{#755e50} beauty　\color{#756356} is　\color{#74685c} an　\color{#75726b} important　\color{#878787} virtue.}}$ 　( ᐡづ ᆺ◝ᐡ)
 
 </p>
 
